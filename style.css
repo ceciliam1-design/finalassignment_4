@@ -1,25 +1,25 @@
 @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap');
 
 :root {
-    --bg-color: #14241B;
-    --header-bg: #0D1912;
-    --card-bg: #1E3327;
-    --text-color: #E6EFE9;
-    --accent-color: #6BBF73;
-    --nav-text: #B8D4BE;
-    --button-text: #0D1912;
-    --border-subtle: rgba(107, 191, 115, 0.25);
+    --bg-color: #1A1612;        
+    --header-bg: #110E0B;       
+    --card-bg: #23281E;         
+    --text-color: #EAE3D2;     
+    --accent-color: #7D9B76;   
+    --nav-text: #C4BBA8;       
+    --button-text: #110E0B;    
+    --border-subtle: rgba(125, 155, 118, 0.28);
 }
 
 body.low-exposure {
-    --bg-color: #1A1114;
-    --header-bg: #120A0D;
-    --card-bg: #291B20;
-    --text-color: #EFE4E6;
-    --accent-color: #C75B8A;
-    --nav-text: #D4B5C2;
-    --button-text: #120A0D;
-    --border-subtle: rgba(199, 91, 138, 0.25);
+    --bg-color: #161118;        
+    --header-bg: #0E0A0F;     
+    --card-bg: #211C24;         
+    --text-color: #E5DCE6;      
+    --accent-color: #8E759E;    
+    --nav-text: #A5B8A3;        
+    --button-text: #0E0A0F;     
+    --border-subtle: rgba(142, 117, 158, 0.28);
 }
 
 body {
@@ -44,7 +44,7 @@ header {
     color: var(--text-color);
     text-align: center;
     padding: 20px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
     border-bottom: 1px solid var(--border-subtle);
     z-index: 1000;
 }
@@ -92,7 +92,7 @@ main {
     max-width: 600px;
     width: 100%;
     border-radius: 14px;
-    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.35);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.42);
     border-left: 8px solid var(--accent-color);
     border-top: 1px solid var(--border-subtle);
     border-right: 1px solid var(--border-subtle);
@@ -108,7 +108,7 @@ img {
     border: 4px solid var(--accent-color);
     margin: 0 auto 20px;
     display: block;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
     transition: filter 0.3s ease, transform 0.3s ease, border-color 0.4s ease;
 }
 
@@ -118,7 +118,7 @@ img {
 }
 
 body.low-exposure img {
-    filter: brightness(0.82) sepia(0.15);
+    filter: brightness(0.80) sepia(0.18) hue-rotate(-10deg);
 }
 
 .form-group { 
@@ -132,7 +132,7 @@ input, textarea {
     margin-top: 6px;
     border: 1px solid var(--border-subtle);
     border-radius: 8px;
-    background: rgba(0, 0, 0, 0.22);
+    background: rgba(0, 0, 0, 0.25);
     color: var(--text-color);
     font-family: inherit;
     box-sizing: border-box;
@@ -142,7 +142,7 @@ input, textarea {
 input:focus, textarea:focus {
     outline: none;
     border-color: var(--accent-color);
-    background: rgba(0, 0, 0, 0.32);
+    background: rgba(0, 0, 0, 0.36);
 }
 
 #toggle-mode, button[type="submit"] {
@@ -163,5 +163,5 @@ input:focus, textarea:focus {
     transform: translateY(-1px);
 }
 
-.error-text { color: #F28B82; font-weight: bold; }
-.success-text { color: #81C995; font-weight: bold; }
+.error-text { color: #D97E73; font-weight: bold; }
+.success-text { color: #8FB387; font-weight: bold; }
